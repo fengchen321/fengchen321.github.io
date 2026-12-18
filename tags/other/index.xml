@@ -23,6 +23,7 @@
 &lt;li>&lt;a href="https://jamesbornholt.com/blog/memory-models/"target="_blank" rel="external nofollow noopener noreferrer">内存一致性模型：Memory Consistency Models: A Tutorial&lt;/a>&lt;/li>
 &lt;li>&lt;a href="https://research.swtch.com/mm"target="_blank" rel="external nofollow noopener noreferrer">内存模型：research!rsc: Memory Models&lt;/a>&lt;/li>
 &lt;li>&lt;a href="https://mohitmishra786.github.io/amILearningEnough/"target="_blank" rel="external nofollow noopener noreferrer">Am I Learning Enough&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://kernel-internals.org/"target="_blank" rel="external nofollow noopener noreferrer">Linux 内核内部机制 &amp;mdash; Linux Kernel Internals&lt;/a>&lt;/li>
 &lt;/ul>
 &lt;h2 id="ai--机器学习" class="heading-element">&lt;span>AI / 机器学习&lt;/span>
  &lt;a href="#ai--%e6%9c%ba%e5%99%a8%e5%ad%a6%e4%b9%a0" class="heading-mark">
@@ -33,6 +34,7 @@
 &lt;li>&lt;a href="https://huggingface.co/learn/mcp-course/"target="_blank" rel="external nofollow noopener noreferrer">MCP Course&lt;/a>&lt;/li>
 &lt;li>&lt;a href="https://github.com/chenzomi12"target="_blank" rel="external nofollow noopener noreferrer">zomi-AI System&lt;/a>&lt;/li>
 &lt;li>&lt;a href="https://arxiv.org/abs/2412.05265"target="_blank" rel="external nofollow noopener noreferrer">Reinforcement Learning: An Overview&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://drive.google.com/file/d/1vABjKH9Xr7Mmconwkmrptv6relysTubZ/view"target="_blank" rel="external nofollow noopener noreferrer">The Little Book of Agent Engineering&lt;/a>&lt;/li>
 &lt;/ul></description></item><item><title>Record</title><link>https://fengchen321.github.io/posts/other/record/</link><pubDate>Sun, 01 Dec 2024 13:33:12 +0800</pubDate><guid>https://fengchen321.github.io/posts/other/record/</guid><category domain="https://fengchen321.github.io/categories/other/">Other</category><description>&lt;h2 id="开发环境" class="heading-element">&lt;span>开发环境&lt;/span>
  &lt;a href="#%e5%bc%80%e5%8f%91%e7%8e%af%e5%a2%83" class="heading-mark">
  &lt;svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">&lt;path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z">&lt;/path>&lt;/svg>

@@ -20,6 +20,7 @@
 - [内存一致性模型：Memory Consistency Models: A Tutorial](https://jamesbornholt.com/blog/memory-models/)
 - [内存模型：research!rsc: Memory Models](https://research.swtch.com/mm)
 - [Am I Learning Enough](https://mohitmishra786.github.io/amILearningEnough/)
+- [Linux 内核内部机制 --- Linux Kernel Internals](https://kernel-internals.org/)
 
 ## AI / 机器学习
 
@@ -27,6 +28,7 @@
 - [MCP Course](https://huggingface.co/learn/mcp-course/)
 - [zomi-AI System](https://github.com/chenzomi12)
 - [Reinforcement Learning: An Overview](https://arxiv.org/abs/2412.05265)
+- [The Little Book of Agent Engineering](https://drive.google.com/file/d/1vABjKH9Xr7Mmconwkmrptv6relysTubZ/view)
 
 
 ---

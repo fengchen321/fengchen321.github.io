@@ -559,6 +559,7 @@
 &lt;li>&lt;a href="https://jamesbornholt.com/blog/memory-models/"target="_blank" rel="external nofollow noopener noreferrer">内存一致性模型：Memory Consistency Models: A Tutorial&lt;/a>&lt;/li>
 &lt;li>&lt;a href="https://research.swtch.com/mm"target="_blank" rel="external nofollow noopener noreferrer">内存模型：research!rsc: Memory Models&lt;/a>&lt;/li>
 &lt;li>&lt;a href="https://mohitmishra786.github.io/amILearningEnough/"target="_blank" rel="external nofollow noopener noreferrer">Am I Learning Enough&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://kernel-internals.org/"target="_blank" rel="external nofollow noopener noreferrer">Linux 内核内部机制 &amp;mdash; Linux Kernel Internals&lt;/a>&lt;/li>
 &lt;/ul>
 &lt;h2 id="ai--机器学习" class="heading-element">&lt;span>AI / 机器学习&lt;/span>
  &lt;a href="#ai--%e6%9c%ba%e5%99%a8%e5%ad%a6%e4%b9%a0" class="heading-mark">
@@ -569,6 +570,7 @@
 &lt;li>&lt;a href="https://huggingface.co/learn/mcp-course/"target="_blank" rel="external nofollow noopener noreferrer">MCP Course&lt;/a>&lt;/li>
 &lt;li>&lt;a href="https://github.com/chenzomi12"target="_blank" rel="external nofollow noopener noreferrer">zomi-AI System&lt;/a>&lt;/li>
 &lt;li>&lt;a href="https://arxiv.org/abs/2412.05265"target="_blank" rel="external nofollow noopener noreferrer">Reinforcement Learning: An Overview&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://drive.google.com/file/d/1vABjKH9Xr7Mmconwkmrptv6relysTubZ/view"target="_blank" rel="external nofollow noopener noreferrer">The Little Book of Agent Engineering&lt;/a>&lt;/li>
 &lt;/ul></description></item><item><title>Record</title><link>https://fengchen321.github.io/posts/other/record/</link><pubDate>Sun, 01 Dec 2024 13:33:12 +0800</pubDate><guid>https://fengchen321.github.io/posts/other/record/</guid><category domain="https://fengchen321.github.io/categories/other/">Other</category><description>&lt;h2 id="开发环境" class="heading-element">&lt;span>开发环境&lt;/span>
  &lt;a href="#%e5%bc%80%e5%8f%91%e7%8e%af%e5%a2%83" class="heading-mark">
  &lt;svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">&lt;path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z">&lt;/path>&lt;/svg>
@@ -738,7 +740,7 @@
  &lt;/a>
 &lt;/h3>&lt;ul>
 &lt;li>你要记住，作为人类，我们拥有良好的适应能力。只要你把一件事情重复足够多次，你自然就会接纳它。&lt;/li>
-&lt;li>如果我真的想跳槽，唯一可能的方法就是，弄明白如何开展我的新业务（维持现有的工作岗位，把这个当作副业），并让它足够成功，这样即便薪水大幅减少，我依然能完成转型。&lt;/li>
+&lt;li>如果我真的想跳槽，唯一可能的方法就是，弄明白如何开展我的新业务(维持现有的工作岗位，把这个当作副业)，并让它足够成功，这样即便薪水大幅减少，我依然能完成转型。&lt;/li>
 &lt;li>遵守自己的原则。专注于正确完成工作。不惧怕承认自己错了，不会文过饰非。持续稳定。勇于承担责任。&lt;/li>
 &lt;li>如果你希望人们接受你的想法，并认可其中的价值，首先你最好先主动给他人以相同的礼遇。如果你不能保全他人的自尊，那你永远也不可能赢得他的心。&lt;/li>
 &lt;li>当你和别人打交道的时候，你应该知道的最重要的一个概念就是：以自己为核心，每个人都希望自己很重要。这是人类最深邃、最致命的欲望之一，也是社会和生活中取得伟大成就的主要动机。&lt;/li>
@@ -855,11 +857,11 @@
 &lt;li>研究科学所需最重要的习惯，就是即使没人教，也能以自己的错误为垫脚石来自我学习。&lt;/li>
 &lt;li>信仰是真狡猾啊 无论好坏 人心都会自己打补丁。&lt;/li>
 &lt;/ul>
-&lt;h2 id="软件工程定律" class="heading-element">&lt;span>软件工程定律&lt;/span>
- &lt;a href="#%e8%bd%af%e4%bb%b6%e5%b7%a5%e7%a8%8b%e5%ae%9a%e5%be%8b" class="heading-mark">
+&lt;h3 id="ai时代的产品创新-manus复盘" class="heading-element">&lt;span>AI时代的产品创新 (Manus复盘)&lt;/span>
+ &lt;a href="#ai%e6%97%b6%e4%bb%a3%e7%9a%84%e4%ba%a7%e5%93%81%e5%88%9b%e6%96%b0-manus%e5%a4%8d%e7%9b%98" class="heading-mark">
  &lt;svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">&lt;path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z">&lt;/path>&lt;/svg>
  &lt;/a>
-&lt;/h2>&lt;p>&lt;a href="https://lawsofsoftwareengineering.com/"target="_blank" rel="external nofollow noopener noreferrer">软件工程定律 &amp;mdash; Laws of Software Engineering&lt;/a>&lt;/p></description></item><item><title>C++并发</title><link>https://fengchen321.github.io/posts/c++/c++%E5%B9%B6%E5%8F%91/</link><pubDate>Sun, 15 Oct 2023 13:33:12 +0800</pubDate><guid>https://fengchen321.github.io/posts/c++/c++%E5%B9%B6%E5%8F%91/</guid><category domain="https://fengchen321.github.io/categories/c++/">C++</category><description>&lt;h2 id="c-concurrency" class="heading-element">&lt;span>C++ Concurrency&lt;/span>
+&lt;/h3>&lt;p>&lt;a href="https://www.youtube.com/watch?v=mfWsUDV12IM"target="_blank" rel="external nofollow noopener noreferrer">北大创投课：AI时代的产品创新&lt;/a>&lt;/p></description></item><item><title>C++并发</title><link>https://fengchen321.github.io/posts/c++/c++%E5%B9%B6%E5%8F%91/</link><pubDate>Sun, 15 Oct 2023 13:33:12 +0800</pubDate><guid>https://fengchen321.github.io/posts/c++/c++%E5%B9%B6%E5%8F%91/</guid><category domain="https://fengchen321.github.io/categories/c++/">C++</category><description>&lt;h2 id="c-concurrency" class="heading-element">&lt;span>C++ Concurrency&lt;/span>
  &lt;a href="#c-concurrency" class="heading-mark">
  &lt;svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">&lt;path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z">&lt;/path>&lt;/svg>
  &lt;/a>
